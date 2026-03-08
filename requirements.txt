@@ -1,10 +1,24 @@
-streamlit
-python-dotenv
-langchain
-langchain-openai
-llama-index
-sentence-transformers
-faiss-cpu
-pypdf
-ragas
-datasets
+streamlit>=1.33.0
+python-dotenv>=1.0.0
+
+# LangChain ecosystem (stable compatible versions)
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-openai==0.1.23
+langchain-text-splitters==0.2.4
+
+# LlamaIndex
+llama-index>=0.10.0
+
+# Embeddings
+sentence-transformers>=2.7.0
+
+# Vector database
+faiss-cpu>=1.8.0
+
+# PDF processing
+pypdf>=4.2.0
+
+# Evaluation
+ragas>=0.1.7
+datasets>=2.19.0
