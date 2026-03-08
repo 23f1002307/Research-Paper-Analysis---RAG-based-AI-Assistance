@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+langchain
+langchain-openai
+llama-index
+sentence-transformers
+faiss-cpu
+pypdf
+ragas
+datasets
